@@ -1,0 +1,21 @@
+{
+  "name": "expenses",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/AsifJamal16/Expences-Tracker-Using-node-js-#readme",
+  "bugs": {
+    "url": "https://github.com/AsifJamal16/Expences-Tracker-Using-node-js-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AsifJamal16/Expences-Tracker-Using-node-js-.git"
+  },
+  "license": "ISC",
+  "author": "Asif Ansari",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  }
+}
